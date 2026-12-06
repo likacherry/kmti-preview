@@ -275,3 +275,44 @@ h2 > .kmti-icon { margin-inline-end: .27em; color: var(--gold-dark); font-size: 
   .dept-admission .actions { justify-content: start; }
   .large-contrast .dept-image { display: none; }
 }
+
+/* Department landing pages: the existing palette, with compact entry routes. */
+.dept-landing-hero .dept-hero-inner { gap: clamp(1.3rem, 4vw, 3.6rem); padding-block: clamp(1.45rem, 3vw, 2.5rem); align-items: stretch; }
+.dept-landing-hero .dept-intro { align-self: center; min-width: 0; }
+.dept-landing-hero .dept-intro .dept-tag { margin-top: 0; margin-bottom: .55rem; font-size: .76rem; }
+.dept-tag { color: var(--gold-dark); font-weight: 700; font-size: .79rem; line-height: 1.4; letter-spacing: .045em; }
+.dept-landing-hero .dept-intro > p:not(.dept-tag) { margin-top: .66rem; }
+.dept-landing-hero .dept-image { min-height: 0; height: 100%; max-height: 24rem; aspect-ratio: auto; }
+.dept-route-list { display: grid; gap: .43rem; margin-top: 1rem; }
+.dept-route { position: relative; display: grid; align-content: center; gap: .15rem; min-height: 3.2rem; padding: .55rem 2.5rem .55rem .75rem; border: 1px solid var(--line); border-inline-start: 3px solid var(--gold); border-radius: .32rem; background: #fff; text-decoration: none; line-height: 1.28; }
+.dept-route > span:first-child { color: var(--gold-dark); font-size: .76rem; font-weight: 700; }
+.dept-route > strong { font-size: .91rem; }
+.dept-route:hover { background: #f4e9d5; border-color: #a98049; }
+.dept-route-arrow { position: absolute; inset-inline-end: .8rem; inset-block-start: 50%; transform: translateY(-50%); color: var(--gold-dark); }
+.dept-audience { border-bottom: 1px solid var(--line); }
+.dept-audience ul { display: flex; flex-wrap: wrap; gap: .15rem 1.3rem; padding: .32rem 0; margin: 0; list-style: none; }
+.dept-audience a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--gold-dark); font-size: .88rem; font-weight: 700; }
+.dept-stage-grid, .dept-admission-grid, .dept-resources { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .9rem; margin-top: 1rem; align-items: start; }
+.dept-admission-grid { align-items: stretch; }
+.dept-admission.dept-landing-admission { padding-block: clamp(1.8rem, 4vw, 3rem); }
+.dept-landing-admission .wrap { display: block; }
+.dept-section-head p { margin-top: .55rem; }
+.dept-admission-card, .dept-resource-card { min-width: 0; padding: 1rem 1.2rem; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--gold); border-radius: .36rem; }
+.dept-admission-card .dept-tag { margin: 0 0 .3rem; color: var(--gold-dark); }
+.dept-admission-card ol { padding-inline-start: 1.25em; margin-block: .75rem .65rem; }
+.dept-admission-card ol li + li { margin-top: .5rem; }
+.dept-link-list { margin: .5rem 0 0; padding: 0; list-style: none; }
+.dept-link-list a { display: inline-flex; align-items: center; min-height: 2.75rem; padding-block: .3rem; color: var(--gold-dark); font-size: .87rem; font-weight: 700; }
+.dept-contact-line { border-top: 1px solid var(--line); padding-top: .7rem; }
+.dept-contact-line a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.dept-landing-admission [id], .dept-resources [id], .dept-section[id] { scroll-margin-top: 1rem; }
+.dept-resources .dept-resource-card h3 { font-size: 1.03rem; }
+.dept-audience a:focus-visible, .dept-route:focus-visible, .dept-link-list a:focus-visible, .dept-contact-line a:focus-visible { outline: 3px solid var(--gold-dark); outline-offset: 3px; }
+.large-contrast .dept-landing-hero .dept-hero-inner { grid-template-columns: minmax(0, 1fr); }
+.large-contrast .dept-landing-hero .dept-image { display: none; }
+@media (max-width: 48rem) {
+ .dept-landing-hero .dept-image { height: auto; max-height: 14rem; aspect-ratio: 16 / 8; }
+ .dept-landing-hero .school-summary { display: none; }
+ .dept-route { min-height: 3.15rem; }
+ .dept-audience ul { gap: 0 .8rem; }
+}
