@@ -4,7 +4,7 @@ root.classList.add('editorial-entry');
 const pageClass={'Профили':'entry-profile','Педагогические разделы':'entry-directory','Поступление':'entry-admission','Афиша и новости':'entry-events','О колледже':'entry-college','Учёба':'entry-study','Платные услуги и студии':'entry-services'}[data.g];
 if(pageClass)root.classList.add(pageClass);
 const headings=[...root.querySelectorAll('h2,h3')].filter(e=>e.textContent.trim()&&!e.closest('details,table,.leaf-actions,.doc-topics,.doc-finder')).slice(0,8);
-if(headings.length>1){
+if(headings.length>1&&!root.querySelector('.school-jump')){
  const nav=document.createElement('nav'), title=document.createElement('h2'), list=document.createElement('ul');
  nav.className='entry-toc';nav.setAttribute('aria-label','На этой странице');title.textContent='На этой странице';nav.append(title,list);
  headings.forEach((head,i)=>{if(!head.id){let name='page-topic-'+(i+1);while(document.getElementById(name))name+='-x';head.id=name;}

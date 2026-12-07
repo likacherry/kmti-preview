@@ -316,3 +316,5 @@ h2 > .kmti-icon { margin-inline-end: .27em; color: var(--gold-dark); font-size: 
  .dept-route { min-height: 3.15rem; }
  .dept-audience ul { gap: 0 .8rem; }
 }
+
+footer .foot-name { line-height:1.4; overflow-wrap:anywhere; }
