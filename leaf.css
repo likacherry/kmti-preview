@@ -21,3 +21,45 @@
 .doc-original a[data-doc-format]::after{content:attr(data-doc-format);display:inline-block;line-height:1.2;font-size:.68rem;font-weight:700;vertical-align:baseline;margin-inline-start:.5rem;padding:.06rem .3rem;border:1px solid currentColor;border-radius:.2rem;text-decoration:none}
 .doc-original img[src*="signature"]{vertical-align:middle}
 @media(max-width:45rem){.disclosure-groups{grid-template-columns:1fr}.doc-original .doc-section-title{scroll-margin-top:5rem}}
+
+/* Official data and archive-neutral editorial layouts. */
+.legal-jump{margin:0 0 1.25rem}
+.legal-jump .map-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+.legal-jump .site-tile{min-height:2.6rem;padding:.5rem .7rem}
+.legal-jump~.wpb-content-wrapper{padding:clamp(.75rem,2.4vw,1.65rem);background:var(--paper,white);border:1px solid var(--line);border-radius:.7rem}
+.legal-jump~.wpb-content-wrapper hr{border:0;border-top:1px solid var(--line);margin:1rem 0}
+.legal-jump~.wpb-content-wrapper [itemprop] a,.legal-jump~.wpb-content-wrapper a[itemprop]{text-underline-offset:.2em}
+.official-quick ul,.entry-toc ul{display:flex;flex-wrap:wrap;list-style:none;padding:0!important;margin:0;gap:.45rem}
+.official-quick a,.entry-toc a{display:block;padding:.42rem .68rem;background:var(--cream);border:1px solid var(--line);border-radius:.35rem}
+.official-layout{display:grid;gap:1.75rem;margin:1.5rem 0}
+.official-section-title,.entry-heading{scroll-margin-top:7rem}
+.official-layout h2.official-section-title{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .65rem}
+.official-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+.official-card,.official-person{border:1px solid var(--line);border-radius:.62rem;background:var(--paper,white);min-width:0;padding:clamp(.85rem,2.1vw,1.3rem)}
+.official-card h3,.official-person h3{margin:0 0 .55rem;font-size:1.15rem;line-height:1.35}
+.official-card strong{font-size:inherit}
+.official-card p:has([itemprop="fullName"]),.official-card p:has([itemprop="shortName"]){margin-bottom:.8rem}
+.official-card :is([itemprop="fullName"],[itemprop="shortName"]){display:block}
+.official-card :is(.official-contact,.official-files,.official-lines){margin:.4rem 0;padding:0!important;list-style:none}
+.official-card :is(.official-contact,.official-files,.official-lines) li{padding:.44rem 0}
+.official-card :is(.official-contact,.official-files,.official-lines) li+li{border-top:1px solid var(--line)}
+.official-person .official-person-role{margin:.25rem 0 .7rem;color:var(--muted)}
+.official-person dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.48rem .7rem;margin:0}
+.official-person dl>div{border-top:1px solid var(--line);padding:.45rem 0}
+.official-person dt{font-weight:700}
+.official-person dd{margin:0}
+.official-person dd p{margin:0}
+.official-rules{margin-top:.65rem}
+.entry-toc{background:var(--cream);border:1px solid var(--line);border-radius:.65rem;margin:0 0 1.2rem;padding:.8rem 1rem}
+.entry-toc h2{margin:0 0 .55rem;font-size:1.08rem}
+.editorial-entry{max-width:var(--max,72rem)}
+.editorial-entry:not(.entry-directory) p:not(.leaf-origin){max-width:76ch}
+.editorial-entry .entry-heading{padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+.editorial-entry .leaf-origin{border:1px solid var(--line);background:var(--cream);border-radius:.5rem;padding:.7rem .85rem}
+.editorial-entry .leaf-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.35rem .85rem}
+.editorial-entry .leaf-actions li+li{margin:0}
+.entry-profile figure:has(img){max-width:min(100%,22rem);border:1px solid var(--line);border-radius:.65rem;overflow:hidden;background:var(--cream)}
+.entry-profile figure img{display:block;width:100%;max-height:24rem}
+.entry-directory .site-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr))}
+@media(max-width:46rem){.official-pair{grid-template-columns:1fr}.official-section-title,.entry-heading{scroll-margin-top:4rem}}
+@media(max-width:26rem){.official-person dl{grid-template-columns:1fr}}

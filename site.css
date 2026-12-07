@@ -26,3 +26,13 @@
 @media (min-width: 48.001rem) { .nav-link[aria-current="page"] { text-decoration: underline; text-underline-offset: .3em; } }
 @media (max-width: 48rem) { .site-footer { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 36rem) { .site-footer { grid-template-columns: 1fr; } .site-hero .hero-image { object-position: 58%; } .site-intro .actions .button { width: fit-content; max-width: 100%; } }
+
+/* Consistent interior rhythm across section and department pages. */
+html:not(:has(head meta[name="description"][content^="Новости ·"])) body:not(.news-original):has(.site-intro) .site-intro{padding-block:clamp(1.7rem,4.7vw,3.8rem)}
+html:not(:has(head meta[name="description"][content^="Новости ·"])) body:not(.news-original) .site-intro .wrap{border-inline-start:3px solid var(--gold-dark);padding-inline-start:clamp(.65rem,2vw,1.3rem)}
+html:not(:has(head meta[name="description"][content^="Новости ·"])) body:not(.news-original) .site-intro .crumb{margin-bottom:.55rem}
+html:not(:has(head meta[name="description"][content^="Новости ·"])) body:not(.news-original) .site-intro h1{max-width:29ch;font-size:clamp(1.75rem,4.3vw,3.55rem)}
+html:not(:has(head meta[name="description"][content^="Новости ·"])) body:not(.news-original) .site-section>.wrap>h2{max-width:35ch}
+html:not(:has(head meta[name="description"][content^="Новости ·"])) body:not(.news-original) .site-section a.site-tile{min-height:4rem;transition:border-color .15s ease}
+html:not(:has(head meta[name="description"][content^="Новости ·"])) body:not(.news-original) .site-section a.site-tile:hover,.site-section a.site-tile:focus-visible{border-color:var(--gold-dark)}
+@media(prefers-reduced-motion:reduce){.site-section a.site-tile{transition:none}}
