@@ -70,3 +70,6 @@
 }
 
 .home-excerpt { margin:-.45rem 1.15rem 1.3rem; line-height:1.55; color:#58473e; font-size:.9rem; }
+.home-revamp > .skip-link { position:absolute; z-index:10; top:.5rem; left:.5rem; background:#fff; padding:.65rem 1rem; transform:translateY(-160%); }
+.home-revamp > .skip-link:focus { transform:none; }
+.slider-cta span,.dept-card b,.home-actions span,.news-bottom span { font-family:Arial,"DejaVu Sans",sans-serif; }
