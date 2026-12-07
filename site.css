@@ -1,0 +1,28 @@
+/* Layout additions: use the existing KMTI typography and palette. */
+.site-section { padding-block: clamp(2rem, 5vw, 4rem); }
+.site-section h2 { margin: 0 0 1.05rem; }
+.site-band, .site-intro { background: var(--cream); border-block: 1px solid var(--line); }
+.site-intro { padding-block: clamp(2.35rem, 6vw, 4.6rem); }
+.site-intro h1, .site-hero h1 { max-width: 22ch; font-size: clamp(2rem, 5vw, 4.2rem); line-height: 1.06; overflow-wrap: anywhere; }
+.site-intro p { max-width: 58ch; margin: .85rem 0 0; font-size: 1.04rem; }
+.site-intro .actions { margin-top: 1.3rem; }
+.site-kicker { font-weight: 700; }
+.site-hero .hero-lead { max-width: 45ch; margin-block: .85rem 0; line-height: 1.5; }
+.site-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr)); gap: .9rem; }
+.site-card, .site-tile { min-width: 0; padding: 1.25rem; border: 1px solid var(--line); border-radius: .5rem; }
+.site-card, .site-grid .site-tile { background: var(--paper, white); }
+.site-card h3 { margin: 0 0 .45rem; }
+.site-card p { margin: .4rem 0 .55rem; }
+.site-card .dept-link-list { margin-top: .55rem; }
+.site-tile { display: grid; gap: .28rem; align-content: start; color: var(--ink); text-decoration: none; }
+.site-tile strong { font-size: 1.075rem; }
+.site-tile strong::after { content: " ↗"; color: var(--gold-dark); white-space: nowrap; }
+.site-tile:hover strong, .site-tile:focus-visible strong { text-decoration: underline; }
+.site-tile span { color: var(--muted); font-size: .94rem; }
+.site-footer { display: grid; grid-template-columns: 1fr 1.35fr 1fr; gap: 1.4rem; align-items: start; }
+.site-footer .foot-links { margin: 0; } .site-footer .site-social, .site-footer .foot-form { margin-top: .8rem; }
+.site-preview-note { margin-top: 1.2rem; font-size: .81rem; }
+.site-footer a, .site-preview-note a { overflow-wrap: anywhere; }
+@media (min-width: 48.001rem) { .nav-link[aria-current="page"] { text-decoration: underline; text-underline-offset: .3em; } }
+@media (max-width: 48rem) { .site-footer { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 36rem) { .site-footer { grid-template-columns: 1fr; } .site-hero .hero-image { object-position: 58%; } .site-intro .actions .button { width: fit-content; max-width: 100%; } }

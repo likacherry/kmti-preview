@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Документы по платному обучению и ссылки на занятия."><title>Платные услуги — КМТИ имени Г. П. Вишневской</title><link rel="stylesheet" href="departments.css"><link rel="stylesheet" href="site.css"></head><body><a class="skip-link" href="#main">К содержанию</a><header>
+  <div class="official">
+    <div class="wrap">
+      <a class="agency" href="https://www.mos.ru/kultura/"><img src="brand-moscow.png" width="239" height="55" alt="Учреждение, подведомственное Департаменту культуры города Москвы"></a>
+      <div class="official-links">
+        <span class="address">Москва, Суздальская ул., 40Б</span>
+        <a class="phone" href="tel:+74957032590">+7 (495) 703-25-90</a>
+        <button type="button" class="a11y-toggle" aria-pressed="false">Версия для слабовидящих</button>
+      </div>
+    </div>
+  </div>
+  <div class="nav-row wrap">
+    <a class="logo" href="index.html" aria-label="КМТИ имени Г. П. Вишневской, главная"><img src="brand-kmti.jpg" width="200" height="133" alt=""></a>
+    <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" hidden>Меню <span aria-hidden="true">&nbsp;☰</span></button>
+    <nav id="main-nav" aria-label="Основная навигация"><ul class="nav-list"><li class="nav-item"><a href="admission.html" class="nav-link">Поступление</a></li><li class="nav-item"><a href="index.html#departments" class="nav-link">Отделения</a></li><li class="nav-item"><a href="study.html" class="nav-link">Учёба</a></li><li class="nav-item"><a href="events.html" class="nav-link">Афиша</a></li><li class="nav-item"><a href="about.html" class="nav-link">О колледже</a></li><li class="nav-item"><a href="contacts.html" class="nav-link">Контакты</a></li><li class="nav-item"><a href="sveden.html" class="nav-link">Сведения об образовательной организации</a></li></ul></nav>
+    <a href="sveden.html" class="mobile-info">Сведения об образовательной организации</a>
+  </div>
+</header><main id="main" tabindex="-1"><section class="site-intro"><div class="wrap"><h1>Платные услуги</h1><p>Документы по платному обучению и ссылки на занятия.</p><div class="actions"><a href="https://kmti.ru/sveden/paid_edu/" class="button button-gold">Официальные условия</a></div></div></section><section class="site-section" id="fees"><div class="wrap"><h2>Платное обучение в колледже</h2><div class="site-grid"><article class="site-card"><h3>Договор и стоимость</h3><ul class="dept-link-list"><li><a href="https://kmti.ru/wp-content/uploads/2023/12/Stoimost2026.pdf">Стоимость на 2026/27 (PDF)</a></li><li><a href="https://kmti.ru/wp-content/uploads/2020/01/23-Obrazec-dogovora-ob-okazanii-platnyh-obrazovatelnyh-uslug-po-programmam-SPO2020.pdf">Образец договора СПО (PDF)</a></li><li><a href="https://kmti.ru/wp-content/uploads/2021/02/Polozhenie-ob-okazanii-platnyh-obrazovatelnyh-uslug-po-programmam-SPO.pdf">Положение по программам СПО (PDF)</a></li><li><a href="https://kmti.ru/sveden/paid_edu/">Официальный подраздел «Платные образовательные услуги»</a></li></ul></article><article class="site-card"><h3>Клубные формирования</h3><p>Отдельно от программ колледжа. Направления и условия уточняйте на странице записи.</p><ul class="dept-link-list"><li><a href="https://kmti.ru/kursy/">Платные клубные формирования</a></li><li><a href="contacts.html">Связаться с колледжем</a></li></ul></article></div></div></section></main><footer class="on-dark dept-footer"><div class="wrap site-footer">
+<div><p class="foot-name">КМТИ им. Г. П. Вишневской</p><p>Москва, ул. Суздальская, 40Б<br><a href="tel:+74957032590">+7 (495) 703-25-90</a></p>
+<p class="site-social"><a href="https://vk.ru/kmti_official">ВКонтакте</a> · <a href="https://t.me/kmti_official">Telegram</a> · <a href="https://max.ru/id7720042247_gos">MAX</a></p></div>
+<ul class="foot-links"><li><a href="sveden.html">Сведения об образовательной организации</a></li><li><a href="contacts.html#access">Доступная среда</a></li><li><a href="https://kmti.ru/wp-content/uploads/2023/11/Politika-obrabotki-personalnyh-dannyh2025.pdf">Политика обработки персональных данных</a></li><li><a href="https://kmti.ru/nezavisimaja-ocenka/">Независимая оценка качества</a></li></ul>
+<form role="search" class="foot-form" action="https://kmti.ru/" method="get"><label for="site-search">Поиск на kmti.ru</label><div class="search-field"><input type="search" id="site-search" name="s" required><button class="button button-gold" type="submit">Найти</button></div></form>
+</div><p class="wrap site-preview-note">Предпросмотр · <a href="https://kmti.ru/">Действующий сайт колледжа</a></p></footer><script>const toggle = document.querySelector('.menu-toggle');
+const menu = document.getElementById('main-nav');
+const desktop = matchMedia('(min-width: 48.001rem)');
+const controls = Array.from(menu.querySelectorAll('button[aria-controls]'));
+
+function setExpanded(control, expanded) {
+  control.setAttribute('aria-expanded', String(expanded));
+  document.getElementById(control.getAttribute('aria-controls')).hidden = !expanded;
+}
+
+function closeSubmenus(except) {
+  for (const control of controls) {
+    if (control !== except) setExpanded(control, false);
+  }
+}
+
+function syncMenu() {
+  closeSubmenus();
+  toggle.hidden = desktop.matches;
+  setExpanded(toggle, desktop.matches);
+}
+
+for (const control of controls) {
+  control.addEventListener('click', () => {
+    const opening = control.getAttribute('aria-expanded') !== 'true';
+    closeSubmenus(control);
+    setExpanded(control, opening);
+  });
+}
+
+toggle.addEventListener('click', () => {
+  const opening = toggle.getAttribute('aria-expanded') !== 'true';
+  if (!opening) closeSubmenus();
+  setExpanded(toggle, opening);
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape') return;
+  const expanded = controls.find((control) => control.getAttribute('aria-expanded') === 'true');
+  if (expanded) {
+    setExpanded(expanded, false);
+    expanded.focus();
+  } else if (!desktop.matches && !menu.hidden) {
+    setExpanded(toggle, false);
+    toggle.focus();
+  }
+});
+
+document.addEventListener('click', (event) => {
+  if (!menu.contains(event.target)) closeSubmenus();
+});
+
+menu.querySelectorAll('a[href^="#"]').forEach((link) => link.addEventListener('click', () => {
+  closeSubmenus();
+  if (!desktop.matches) setExpanded(toggle, false);
+}));
+
+const accessibility = document.querySelector('.a11y-toggle');
+try {
+  const active = localStorage.getItem('kmti-large-contrast') === '1';
+  document.documentElement.classList.toggle('large-contrast',active);
+  accessibility.setAttribute('aria-pressed',String(active));
+} catch {}
+accessibility.addEventListener('click', () => {
+  const enabled = document.documentElement.classList.toggle('large-contrast');
+  accessibility.setAttribute('aria-pressed', String(enabled));
+  try { localStorage.setItem('kmti-large-contrast',enabled ? '1' : '0'); } catch {}
+});
+
+desktop.addEventListener('change', syncMenu);
+syncMenu();
+</script></body></html>
